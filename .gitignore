@@ -77,3 +77,7 @@ crashlytics-build.properties
 Vampire stealth game/Library/ArtifactDB
 Vampire stealth game/Library/PackageCache/com.unity.burst@6bb9aca3ef38/.Runtime/libburst-llvm-19.dylib
 Vampire stealth game/Library/Search/98957a664bd18c47a3e41b2a0189ef53.SearchIndexArtifactImporter.262146.b.index
+/Vampire stealth game/Library
+/Vampire stealth game/Temp
+/Vampire stealth game/UserSettings
+/Vampire stealth game/Logs
